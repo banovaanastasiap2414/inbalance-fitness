@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>IN BALANCE — Fitness Club</title>
+<link rel="icon" type="image/png" href="images/iic.png">
+    <!-- Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Навигация -->
+<nav class="navbar navbar-expand-lg navbar-dark main-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="#">
+            IN<span>BALANCE</span>
+            <small>FITNESS CLUB</small>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+            <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#">Главная</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#trainings">Тренировки</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#trainers">Тренеры</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#subscriptions">Абонементы</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contacts">Контакты</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#subscriptions" class="btn btn-main nav-button">
+                        Начать сейчас
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<!-- Главный экран -->
+<header class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+
+                <p class="hero-label">
+                    <span></span> YOUR BODY. YOUR BALANCE. YOUR POWER.
+                </p>
+
+                <h1>
+                    НАЙДИ СВОЮ<br>
+                    <span>СИЛУ</span> В БАЛАНСЕ
+                </h1>
+
+                <p class="hero-description">
+                    Пространство, где движение становится привычкой,
+                    сила превращается в уверенность, а забота о себе —
+                    частью жизни.
+                </p>
+
+                <div class="d-flex flex-wrap gap-3 mt-4">
+                    <a href="#subscriptions" class="btn btn-main hero-button">
+                        Записаться на тренировку →
+                    </a>
+
+                    <a href="#trainings" class="btn btn-outline-light hero-outline">
+                        Наши направления
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>06+</strong>
+                        <span>Направлений</span>
+                    </div>
+                    <div>
+                        <strong>12</strong>
+                        <span>Профессиональных тренеров</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Фокус на тебе</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="hero-line"></span>
+        <span>01 / 06</span>
+    </div>
+</header>
+
+<!-- Направления тренировок -->
+<section class="trainings-section" id="trainings">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-label">MOVE WITH PURPOSE</p>
+                <h2 class="section-title">НАШИ НАПРАВЛЕНИЯ</h2>
+            </div>
+
+            <p class="heading-description">
+                Выбирай свой ритм, открывай новые возможности
+                и находи баланс в каждом движении.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-6 col-md-6">
+                <article class="training-card">
+                    <img src="images/fitness.png" alt="Силовая тренировка">
+                    <div class="training-overlay"></div>
+                    <div class="training-content">
+                        <span class="training-number">01 / STRENGTH</span>
+                        <h3>STRENGTH<br>TRAINING</h3>
+                        <p>Сила начинается с уверенности в себе.</p>
+                        <a href="#subscriptions" class="training-link">
+                            Подробнее <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+                <article class="training-card">
+                    <img src="images/yoga.jpg" alt="Занятие йогой">
+                    <div class="training-overlay"></div>
+                    <div class="training-content">
+                        <span class="training-number">02 / BALANCE</span>
+                        <h3>YOGA &<br>BALANCE</h3>
+                        <p>Гармония тела, движения и спокойствия.</p>
+                        <a href="#subscriptions" class="training-link">
+                            Подробнее <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+                <article class="training-card">
+                    <img src="images/boxing.jpg" alt="Боксёрские перчатки">
+                    <div class="training-overlay"></div>
+                    <div class="training-content">
+                        <span class="training-number">03 / ENERGY</span>
+                        <h3>BOXING<br>CLUB</h3>
+                        <p>Энергия, концентрация и новые навыки.</p>
+                        <a href="#subscriptions" class="training-link">
+                            Подробнее <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+                <article class="training-card">
+                    <img src="images/cardio.png" alt="Кардиотренировка">
+                    <div class="training-overlay"></div>
+                    <div class="training-content">
+                        <span class="training-number">04 / ENDURANCE</span>
+                        <h3>CARDIO<br>POWER</h3>
+                        <p>Движение, которое заряжает энергией.</p>
+                        <a href="#subscriptions" class="training-link">
+                            Подробнее <span>↗</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!--  тренеры -->
+<section class="trainers-section" id="trainers">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <div>
+                <p class="section-label">MEET OUR TEAM</p>
+                <h2 class="section-title">ЛЮДИ, КОТОРЫЕ<br>ВДОХНОВЛЯЮТ</h2>
+            </div>
+
+            <p class="heading-description">
+                Профессионализм, внимание к деталям
+                и индивидуальный подход к каждому.
+                Твоя цель — наша общая работа.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-4 col-md-6">
+                <article class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/trainer1.jpg" alt="Тренер Анна">
+                        <span class="trainer-number">01</span>
+                    </div>
+
+                    <div class="trainer-info">
+                        <div>
+                            <p class="trainer-role">FITNESS & STRENGTH</p>
+                            <h3>Банова Анастасия</h3>
+                        </div>
+                        <span class="trainer-arrow">↗</span>
+                    </div>
+
+                    <p class="trainer-description">
+                        Персональные тренировки и силовые программы.
+                    </p>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <article class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/trainer2.jpg" alt="Тренер Максим">
+                        <span class="trainer-number">02</span>
+                    </div>
+
+                    <div class="trainer-info">
+                        <div>
+                            <p class="trainer-role">STRENGTH & CONDITIONING</p>
+                            <h3>Донцова Анастасия</h3>
+                        </div>
+                        <span class="trainer-arrow">↗</span>
+                    </div>
+
+                    <p class="trainer-description">
+                        Функциональные и силовые тренировки.
+                    </p>
+                </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <article class="trainer-card">
+                    <div class="trainer-image">
+                        <img src="images/trainer3.jpg" alt="Тренер София">
+                        <span class="trainer-number">03</span>
+                    </div>
+
+                    <div class="trainer-info">
+                        <div>
+                            <p class="trainer-role">YOGA & WELLNESS</p>
+                            <h3>Александр Пашали</h3>
+                        </div>
+                        <span class="trainer-arrow">↗</span>
+                    </div>
+
+                    <p class="trainer-description">
+                        Йога, растяжка и тренировки на баланс.
+                    </p>
+                </article>
+            </div>
+
+        </div>
+
+        <div class="trainers-bottom">
+            <span>01 — 03</span>
+            <span class="trainers-line"></span>
+            <span>YOUR TEAM. YOUR SUPPORT.</span>
+        </div>
+
+    </div>
+</section>
+
+
+
+<section class="schedule-section" id="schedule">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="schedule-label">НАШЕ РАСПИСАНИЕ</span>
+            <h2 class="section-title">ВРЕМЯ ДЛЯ СЕБЯ.</h2>
+            <p class="section-subtitle">
+                Выбери удобное время и найди тренировку по душе
+            </p>
+        </div>
+
+        <div class="schedule-days">
+            <div class="schedule-day">
+                <span>ПН</span>
+                <strong>01</strong>
+            </div>
+            <div class="schedule-day active">
+                <span>ВТ</span>
+                <strong>02</strong>
+            </div>
+            <div class="schedule-day">
+                <span>СР</span>
+                <strong>03</strong>
+            </div>
+            <div class="schedule-day">
+                <span>ЧТ</span>
+                <strong>04</strong>
+            </div>
+            <div class="schedule-day">
+                <span>ПТ</span>
+                <strong>05</strong>
+            </div>
+            <div class="schedule-day">
+                <span>СБ</span>
+                <strong>06</strong>
+            </div>
+        </div>
+
+        <div class="schedule-list">
+
+            <div class="schedule-item">
+                <div class="schedule-time">09:00</div>
+                <div class="schedule-line pink-line"></div>
+                <div class="schedule-info">
+                    <h4>Morning Yoga</h4>
+                    <p>София Белова · Зал 02</p>
+                </div>
+                <span class="schedule-tag yoga-tag">YOGA</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">10:30</div>
+                <div class="schedule-line blue-line"></div>
+                <div class="schedule-info">
+                    <h4>Pilates & Stretch</h4>
+                    <p>Анна Морозова · Зал 01</p>
+                </div>
+                <span class="schedule-tag pilates-tag">PILATES</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">13:00</div>
+                <div class="schedule-line pink-line"></div>
+                <div class="schedule-info">
+                    <h4>Cardio Power</h4>
+                    <p>Максим Орлов · Зал 03</p>
+                </div>
+                <span class="schedule-tag cardio-tag">CARDIO</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">17:00</div>
+                <div class="schedule-line blue-line"></div>
+                <div class="schedule-info">
+                    <h4>Strength Training</h4>
+                    <p>Анна Морозова · Зал 01</p>
+                </div>
+                <span class="schedule-tag strength-tag">STRENGTH</span>
+            </div>
+
+            <div class="schedule-item">
+                <div class="schedule-time">18:30</div>
+                <div class="schedule-line pink-line"></div>
+                <div class="schedule-info">
+                    <h4>Full Body Workout</h4>
+                    <p>Максим Орлов · Зал 03</p>
+                </div>
+                <span class="schedule-tag workout-tag">WORKOUT</span>
+            </div>
+
+        </div>
+
+        <p class="schedule-note">
+            Каждая тренировка — ещё один шаг к балансу.
+        </p>
+
+    </div>
+</section>
+
+<!-- Абонементы -->
+<section class="subscriptions-section" id="subscriptions">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="schedule-label">ВЫБЕРИ СВОЙ РИТМ</span>
+            <h2 class="section-title">ТВОЙ БАЛАНС.</h2>
+            <p class="section-subtitle">
+                Подбери абонемент, который подходит именно тебе
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="subscription-card">
+                    <span class="subscription-number">01</span>
+                    <h3>START</h3>
+                    <p class="subscription-description">
+                        Для знакомства с тренировками
+                    </p>
+
+                    <div class="subscription-price">
+                        350 <span>MDL / месяц</span>
+                    </div>
+
+                    <ul>
+                        <li>8 тренировок в месяц</li>
+                        <li>Доступ к групповым занятиям</li>
+                        <li>Помощь тренера</li>
+                    </ul>
+
+                    <a href="#contacts" class="subscription-button">
+                        Выбрать абонемент
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="subscription-card subscription-featured">
+                    <span class="popular-label">ПОПУЛЯРНЫЙ</span>
+                    <span class="subscription-number">02</span>
+                    <h3>ACTIVE</h3>
+                    <p class="subscription-description">
+                        Для регулярных тренировок
+                    </p>
+
+                    <div class="subscription-price">
+                        550 <span>MDL / месяц</span>
+                    </div>
+
+                    <ul>
+                        <li>12 тренировок в месяц</li>
+                        <li>Все групповые занятия</li>
+                        <li>Консультация тренера</li>
+                        <li>Доступ в зону кардио</li>
+                    </ul>
+
+                    <a href="#contacts" class="subscription-button">
+                        Выбрать абонемент
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <div class="subscription-card">
+                    <span class="subscription-number">03</span>
+                    <h3>PREMIUM</h3>
+                    <p class="subscription-description">
+                        Максимум возможностей
+                    </p>
+
+                    <div class="subscription-price">
+                        750 <span>MDL / месяц</span>
+                    </div>
+
+                    <ul>
+                        <li>Безлимитные тренировки</li>
+                        <li>Все групповые занятия</li>
+                        <li>Персональная консультация</li>
+                        <li>Доступ ко всем зонам клуба</li>
+                    </ul>
+
+                    <a href="#contacts" class="subscription-button">
+                        Выбрать абонемент
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Контакты -->
+<section class="contacts-section" id="contacts">
+    <div class="container">
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+                <span class="schedule-label">МЫ ЖДЁМ ТЕБЯ</span>
+                <h2 class="section-title">НАЧНИ СВОЙ ПУТЬ К БАЛАНСУ.</h2>
+                <p class="contacts-description">
+                    Сделай первый шаг к активной и гармоничной жизни.
+                    Мы поможем подобрать подходящие тренировки
+                    и ответим на все твои вопросы.
+                </p>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">⌖</span>
+                        <div>
+                            <strong>Наш адрес</strong>
+                            <p>Кишинёв, Молдова</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">✉</span>
+                        <div>
+                            <strong>Электронная почта</strong>
+                            <p>hello@inbalance.md</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">◷</span>
+                        <div>
+                            <strong>Время работы</strong>
+                            <p>Пн – Сб: 08:00 – 21:00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6">
+                <div class="contact-form">
+                    <h3>ОСТАВЬ ЗАЯВКУ</h3>
+                    <p>Мы свяжемся с тобой и расскажем подробнее.</p>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="contactName" class="form-label">Твоё имя</label>
+                            <input type="text" class="form-control"
+                                   id="contactName" placeholder="Введите имя">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="contactPhone" class="form-label">Телефон</label>
+                            <input type="tel" class="form-control"
+                                   id="contactPhone" placeholder="+373 ...">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="contactMessage" class="form-label">Сообщение</label>
+                            <textarea class="form-control" id="contactMessage"
+                                      rows="3" placeholder="Чем мы можем помочь?"></textarea>
+                        </div>
+
+                        <button type="button" class="btn-main w-100">
+                            Отправить заявку
+                        </button>
+                    </form>
+                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="footer-content">
+            <a href="#" class="footer-logo">IN<span>BALANCE</span></a>
+            <p>Найди свой ритм. Почувствуй баланс.</p>
+
+            <div class="footer-links">
+                <a href="#trainings">Тренировки</a>
+                <a href="#trainers">Тренеры</a>
+                <a href="#subscriptions">Абонементы</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 IN BALANCE. Все права защищены.</span>
+            <span>FITNESS · WELLNESS · BALANCE</span>
+        </div>
+    </div>
+</footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

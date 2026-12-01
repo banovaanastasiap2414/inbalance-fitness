@@ -1,0 +1,978 @@
+
+:root {
+    --dark: #100D10;
+    --graphite: #2E2D37;
+    --gray: #6D6E7A;
+    --pink: #C3B3BC;
+    --blue: #B9C5D6;
+    --light: #F4F2F3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--light);
+    color: var(--dark);
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+}
+
+/* общие секции */
+section {
+    padding: 90px 0;
+}
+
+.section-title {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+.section-subtitle {
+    color: var(--gray);
+    font-size: 16px;
+    margin-bottom: 45px;
+}
+
+/* кнопки */
+.btn-main {
+    background-color: var(--pink);
+    color: var(--dark);
+    border: 1px solid var(--pink);
+    padding: 13px 28px;
+    border-radius: 4px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background-color: var(--blue);
+    border-color: var(--blue);
+    color: var(--dark);
+}
+
+/* адаптивность */
+@media (max-width: 768px) {
+    section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+}
+
+/* Навигация */
+.main-navbar {
+    background-color: var(--dark);
+    padding: 18px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #FFFFFF !important;
+    line-height: 1;
+}
+
+.navbar-brand span {
+    color: var(--pink);
+}
+
+.navbar-brand small {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 5px;
+    color: var(--blue);
+    margin-top: 6px;
+}
+
+.main-navbar .nav-link {
+    color: #D6D3D8;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
+    color: var(--pink);
+}
+
+.nav-button {
+    padding: 10px 20px;
+}
+
+/* Главный экран */
+.hero {
+    min-height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    background:
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=2000&q=85")
+        center 45% / cover no-repeat;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 13, 16, 0.97) 0%,
+        rgba(16, 13, 16, 0.82) 48%,
+        rgba(16, 13, 16, 0.25) 100%
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 65px;
+    padding-bottom: 100px;
+}
+
+.hero-label {
+    color: var(--blue);
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.hero-label span {
+    display: inline-block;
+    width: 30px;
+    height: 2px;
+    background-color: var(--pink);
+    vertical-align: middle;
+    margin-right: 10px;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 6vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: var(--pink);
+}
+
+.hero-description {
+    max-width: 540px;
+    color: #D5D2D8;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-button {
+    padding: 15px 25px;
+}
+
+.hero-outline {
+    border-radius: 4px;
+    padding: 15px 25px;
+    font-size: 14px;
+}
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 65px;
+}
+
+.hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.hero-stats strong {
+    font-size: 29px;
+    color: var(--pink);
+}
+
+.hero-stats span {
+    font-size: 11px;
+    color: #D0CDD3;
+    letter-spacing: 1px;
+}
+
+.hero-bottom {
+    position: absolute;
+    bottom: 25px;
+    left: 0;
+    width: 100%;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: #D5D2D8;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.hero-line {
+    height: 1px;
+    background-color: var(--pink);
+    width: 70px;
+}
+
+/* Мобильная версия */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 650px;
+        background-position: 60% center;
+    }
+
+    .hero-overlay {
+        background: rgba(16, 13, 16, 0.78);
+    }
+
+    .hero-content {
+        padding-top: 65px;
+        padding-bottom: 80px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero-stats {
+        gap: 25px;
+        margin-top: 45px;
+    }
+
+    .hero-stats strong {
+        font-size: 24px;
+    }
+
+    .main-navbar .navbar-nav {
+        align-items: flex-start !important;
+        padding-top: 20px;
+    }
+}
+
+/* Направления тренировок */
+.trainings-section {
+    background-color: var(--light);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.section-label {
+    color: var(--gray);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.section-heading .section-title {
+    margin-bottom: 0;
+    color: var(--dark);
+}
+
+.heading-description {
+    max-width: 350px;
+    color: var(--gray);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+.training-card {
+    position: relative;
+    height: 390px;
+    overflow: hidden;
+    background-color: var(--graphite);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.training-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.training-card:hover img {
+    transform: scale(1.08);
+}
+
+.training-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(16, 13, 16, 0.95) 0%,
+        rgba(16, 13, 16, 0.25) 75%,
+        rgba(16, 13, 16, 0.1) 100%
+    );
+}
+
+.training-content {
+    position: absolute;
+    left: 30px;
+    right: 25px;
+    bottom: 28px;
+    color: white;
+}
+
+.training-number {
+    color: var(--blue);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.training-content h3 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.05;
+    margin: 15px 0 10px;
+    letter-spacing: 1px;
+}
+
+.training-content p {
+    color: #D8D4DA;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.training-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--pink);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.training-link span {
+    font-size: 20px;
+}
+
+.training-link:hover {
+    color: white;
+    gap: 18px;
+}
+
+/* Адаптивность карточек */
+@media (max-width: 768px) {
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .heading-description {
+        max-width: 100%;
+    }
+
+    .training-card {
+        height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    .training-card {
+        height: 320px;
+    }
+
+    .training-content {
+        left: 20px;
+        bottom: 20px;
+    }
+
+    .training-content h3 {
+        font-size: 29px;
+    }
+}
+
+/* Наши тренеры */
+.trainers-section {
+    background-color: #EAE7E9;
+}
+
+.trainer-card {
+    height: 100%;
+}
+
+.trainer-image {
+    position: relative;
+    height: 420px;
+    overflow: hidden;
+    background-color: var(--graphite);
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.6s ease;
+}
+
+.trainer-card:hover .trainer-image img {
+    transform: scale(1.05);
+}
+
+.trainer-number {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    background-color: rgba(16, 13, 16, 0.75);
+    color: var(--pink);
+    padding: 8px 13px;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.trainer-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 22px;
+}
+
+.trainer-role {
+    color: var(--gray);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.trainer-info h3 {
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--dark);
+    margin: 0;
+}
+
+.trainer-arrow {
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--pink);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    transition: 0.3s;
+}
+
+.trainer-card:hover .trainer-arrow {
+    background-color: var(--graphite);
+    color: white;
+    border-color: var(--graphite);
+}
+
+.trainer-description {
+    color: var(--gray);
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.trainers-bottom {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 55px;
+    color: var(--gray);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.trainers-line {
+    height: 1px;
+    background-color: var(--pink);
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .trainer-image {
+        height: 380px;
+    }
+}
+
+@media (max-width: 480px) {
+    .trainer-image {
+        height: 350px;
+    }
+
+    .trainer-info h3 {
+        font-size: 21px;
+    }
+}
+
+
+
+/* Расписание */
+.schedule-section {
+    background-color: #F4F2F3;
+}
+
+.schedule-label {
+    color: #A98D9C;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.schedule-days {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+    flex-wrap: wrap;
+}
+
+.schedule-day {
+    width: 75px;
+    height: 85px;
+    background: #FFFFFF;
+    border: 1px solid #E8E2E6;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    color: var(--gray);
+}
+
+.schedule-day span {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.schedule-day strong {
+    font-size: 23px;
+    color: var(--dark);
+}
+
+.schedule-day.active {
+    background: #C3B3BC;
+    border-color: #C3B3BC;
+}
+
+.schedule-list {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.schedule-item {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: #FFFFFF;
+    padding: 23px 30px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    border: 1px solid #EAE5E8;
+    transition: 0.3s;
+}
+
+.schedule-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(46, 45, 55, 0.07);
+}
+
+.schedule-time {
+    min-width: 65px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dark);
+}
+
+.schedule-line {
+    width: 4px;
+    height: 48px;
+    border-radius: 5px;
+}
+
+.pink-line {
+    background: #C3B3BC;
+}
+
+.blue-line {
+    background: #B9C5D6;
+}
+
+.schedule-info {
+    flex: 1;
+}
+
+.schedule-info h4 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.schedule-info p {
+    color: var(--gray);
+    font-size: 13px;
+    margin: 0;
+}
+
+.schedule-tag {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 8px 12px;
+    border-radius: 5px;
+}
+
+.yoga-tag, .cardio-tag, .workout-tag {
+    background: #F0E9ED;
+    color: #876D7B;
+}
+
+.pilates-tag, .strength-tag {
+    background: #EAF0F6;
+    color: #64788F;
+}
+
+.schedule-note {
+    text-align: center;
+    color: var(--gray);
+    font-size: 14px;
+    margin-top: 30px;
+}
+
+@media (max-width: 576px) {
+    .schedule-item {
+        padding: 18px 12px;
+        gap: 12px;
+    }
+
+    .schedule-time {
+        min-width: 48px;
+        font-size: 15px;
+    }
+
+    .schedule-info h4 {
+        font-size: 14px;
+    }
+
+    .schedule-info p {
+        font-size: 11px;
+    }
+
+    .schedule-tag {
+        font-size: 8px;
+        padding: 6px;
+    }
+
+    .schedule-day {
+        width: 58px;
+        height: 70px;
+    }
+}
+
+/* Абонементы */
+.subscriptions-section {
+    background: #FFFFFF;
+}
+
+.subscription-card {
+    position: relative;
+    height: 100%;
+    padding: 38px 30px;
+    background: #F7F5F6;
+    border: 1px solid #EAE5E8;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.subscription-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(46, 45, 55, 0.09);
+}
+
+.subscription-number {
+    display: block;
+    color: #A98D9C;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.subscription-card h3 {
+    font-size: 27px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.subscription-description {
+    color: var(--gray);
+    font-size: 14px;
+    min-height: 40px;
+}
+
+.subscription-price {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 25px 0;
+}
+
+.subscription-price span {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--gray);
+}
+
+.subscription-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.subscription-card li {
+    padding: 10px 0;
+    border-bottom: 1px solid #E7E1E5;
+    color: var(--graphite);
+    font-size: 14px;
+}
+
+.subscription-card li::before {
+    content: "✓";
+    color: #A98D9C;
+    font-weight: 700;
+    margin-right: 10px;
+}
+
+.subscription-button {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    padding: 13px 15px;
+    background: var(--pink);
+    color: var(--dark);
+    border: 1px solid var(--pink);
+    border-radius: 6px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.subscription-button:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: var(--dark);
+}
+
+.subscription-featured {
+    background: #F0EDF0;
+    border: 2px solid #C3B3BC;
+}
+
+.popular-label {
+    position: absolute;
+    top: 0;
+    right: 22px;
+    padding: 7px 12px;
+    background: #C3B3BC;
+    color: #100D10;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-radius: 0 0 5px 5px;
+}
+
+@media (max-width: 576px) {
+    .subscription-card {
+        padding: 30px 22px;
+    }
+}
+
+/* Контакты */
+.contacts-section {
+    background: #F4F2F3;
+}
+
+.contacts-description {
+    color: var(--gray);
+    line-height: 1.8;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E9E1E6;
+    color: #876D7B;
+    border-radius: 8px;
+    font-size: 23px;
+}
+
+.contact-item strong {
+    font-size: 14px;
+}
+
+.contact-item p {
+    color: var(--gray);
+    font-size: 13px;
+    margin: 4px 0 0;
+}
+
+.contact-form {
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #EAE5E8;
+}
+
+.contact-form h3 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.contact-form > p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border: 1px solid #E5DFE3;
+    background: #FAF9FA;
+}
+
+.contact-form .form-control:focus {
+    border-color: #C3B3BC;
+    box-shadow: 0 0 0 3px rgba(195, 179, 188, 0.2);
+}
+
+.contact-form .form-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-note {
+    display: block;
+    color: var(--gray);
+    font-size: 11px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+/* Подвал */
+.main-footer {
+    background: #2E2D37;
+    color: #FFFFFF;
+    padding: 45px 0 20px;
+}
+
+.footer-content {
+    text-align: center;
+}
+
+.footer-logo {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: #C3B3BC;
+}
+
+.footer-content > p {
+    color: #C5C2C8;
+    font-size: 14px;
+    margin: 12px 0 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.footer-links a {
+    color: #E5E1E5;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #C3B3BC;
+}
+
+.footer-bottom {
+    border-top: 1px solid #55525C;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    color: #B8B5BD;
+    font-size: 11px;
+}
+
+@media (max-width: 576px) {
+    .contact-form {
+        padding: 25px 18px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+
+    .footer-bottom {
+        justify-content: center;
+        text-align: center;
+    }
+}
